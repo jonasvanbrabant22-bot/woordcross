@@ -1,8 +1,15 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BMX Woordcross</title>
 <meta name="claude:search" content="Nederlands typspel en spellingspel voor kinderen van het 2de leerjaar in BMX-stijl. Typ het woord juist en de fietser springt, verdien munten en pimp je fiets. Niveaus, dictee en eigen woorden zijn instelbaar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Lilita+One&display=swap">
 <style>
+[hidden]{display:none!important}
+body{margin:0}
 /* one-screen game: HUD, dirt track, number-plate word card, big keyboard */
 :root{
   --sky:#8fd3f4; --dirt:#b9622a; --dirt-dark:#6e3413; --ink:#1c2030; --plate:#ffd21f;
@@ -56,6 +63,8 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .sw{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);margin-right:6px;vertical-align:-2px}
 @media (max-height:640px){#prompt{font-size:1.4rem;min-height:1.8rem}#slots span{height:38px;line-height:36px;font-size:1.3rem}#kb{gap:4px}button{padding:3px 10px}}
 </style>
+</head>
+<body>
 
 <div id="app">
   <div id="hud">
@@ -353,3 +362,5 @@ ride=[wordPool()[0]||"fiets"];slots();$("prompt").textContent=ride[0];$("bHear")
 requestAnimationFrame(frame);
 home();
 </script>
+</body>
+</html>
